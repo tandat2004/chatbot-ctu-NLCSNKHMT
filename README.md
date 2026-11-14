@@ -8,6 +8,8 @@
 
 ## 📌 Báo cáo tiến độ & Danh mục tài liệu
 * 📑 **Báo cáo Giai đoạn 2 (Xây dựng CSDL tri thức & Hệ thống tìm kiếm):** 👉 [Xem file BAO_CAO_GIAI_DOAN_2.md](./BAO_CAO_GIAI_DOAN_2.md)
+* 📑 **Báo cáo Giai đoạn 3 (Xây dựng Trợ lý ảo hỏi đáp bằng ngôn ngữ tự nhiên):** 👉 [Xem file BAO_CAO_GIAI_DOAN_3.md](./BAO_CAO_GIAI_DOAN_3.md)
+* 📑 **Báo cáo Giai đoạn 4 (Xây dựng giao diện & Các chức năng hỗ trợ sinh viên):** 👉 [Xem file BAO_CAO_GIAI_DOAN_4.md](./BAO_CAO_GIAI_DOAN_4.md)
 * 📚 **Danh mục chi tiết 97 tài liệu hiện có trong hệ thống:** 👉 [Xem file DANH_MUC_TAI_LIEU.md](./DANH_MUC_TAI_LIEU.md)
 
 ---

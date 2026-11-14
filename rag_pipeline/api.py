@@ -136,11 +136,15 @@ class ChatRequest(BaseModel):
 # Hàm phân loại chủ đề (Yêu cầu 4)
 def classify_topic(query: str) -> str:
     q = query.lower()
-    if any(w in q for w in ["học phí", "tiền", "học bổng", "miễn giảm"]):
+    if any(w in q for w in ["học phí", "tiền", "học bổng", "miễn giảm", "trợ cấp", "chi phí", "vay vốn"]):
         return "💰 Tài chính & Học bổng"
-    elif any(w in q for w in ["ký túc xá", "ktx", "nội trú", "phòng", "chỗ ở"]):
+    elif any(w in q for w in ["ký túc xá", "ktx", "nội trú", "ngoại trú", "phòng", "chỗ ở", "căng tin", "gửi xe"]):
         return "🏠 Ký túc xá & Đời sống"
-    elif any(w in q for w in ["đăng ký", "tín chỉ", "điểm", "thi", "nghỉ học", "bảo lưu", "phòng học", "c1", "c2"]):
+    elif any(w in q for w in ["đoàn", "hội", "clb", "câu lạc bộ", "5 tốt", "rèn luyện", "tình nguyện", "phong trào"]):
+        return "👥 Đoàn - Hội & Phong trào"
+    elif any(w in q for w in ["biểu mẫu", "mẫu đơn", "xác nhận", "giấy tờ", "thủ tục", "bhyt", "bảo hiểm", "thẻ sinh viên", "myctu"]):
+        return "📋 Thủ tục & Dịch vụ"
+    elif any(w in q for w in ["đăng ký", "học phần", "tín chỉ", "điểm", "thi", "nghỉ học", "bảo lưu", "phòng học", "c1", "c2", "tốt nghiệp", "cảnh báo"]):
         return "📚 Đào tạo & Học vụ"
     return "🔍 Thông tin chung"
 GREETING_KEYWORDS = ["chào", "xin chào", "hello", "hi", "bạn là ai", "trợ lý là ai", "cảm ơn", "thank"]

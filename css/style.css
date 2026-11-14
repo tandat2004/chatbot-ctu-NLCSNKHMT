@@ -694,6 +694,22 @@ body {
   color: var(--ctu-navy);
 }
 
+/* Thẻ hiển thị chủ đề câu hỏi (Phân loại tự động) */
+.msg-topic-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #f1f5f9;
+  color: #3b82f6;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  border: 1px solid #e2e8f0;
+  letter-spacing: 0.2px;
+}
+
 /* Thẻ trích dẫn số [1], [2] tương tác được */
 .citation-badge {
   display: inline-flex;
